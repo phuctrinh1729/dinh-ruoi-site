@@ -1,0 +1,106 @@
+{
+  "name": {
+    "vi": "Đình Ruối (Đình Kiến Quốc)",
+    "en": "Đình Ruối (Kiến Quốc Communal House)"
+  },
+  "location": {
+    "vi": "Thôn Ngọc Chuế, xã Tân Minh, tỉnh Ninh Bình. Trước đây thuộc xã Trung Nghĩa, huyện Ý Yên, tỉnh Nam Định.",
+    "en": "Ngọc Chuế hamlet, Tân Minh commune, Ninh Bình province. Formerly in Trung Nghĩa commune, Ý Yên district, Nam Định province."
+  },
+  "status": {
+    "vi": "Di tích lịch sử – văn hóa cấp quốc gia, công nhận năm 1992",
+    "en": "National-level historical and cultural relic, recognized in 1992"
+  },
+  "timeline": [
+    {
+      "year": "1426",
+      "vi": "Giặc Minh đóng quân ở thành Cổ Lộng, trung tâm đàn áp khu vực phía nam đồng bằng sông Hồng. Nghĩa quân Lam Sơn về sau hạ được thành này với sự giúp sức của bà Lương Thị Minh Nguyệt.",
+      "sources": [
+        "S2",
+        "S5"
+      ],
+      "en": "Giặc Minh đóng quân ở thành Cổ Lộng, trung tâm đàn áp khu vực phía nam đồng bằng sông Hồng. Nghĩa quân Lam Sơn về sau hạ được thành này với sự giúp sức của bà Lương Thị Minh Nguyệt."
+    },
+    {
+      "year": "1433",
+      "vi": "Hai ông bà Lương Thị Minh Nguyệt và Đinh Tuấn qua đời. Vua Lê Thái Tổ phong Nhị vị Phúc thần và cho lập đền Kiến Quốc ở làng Ngọc Chuế, dân gian gọi là đền Ruối.",
+      "sources": [
+        "S1"
+      ],
+      "en": "Hai ông bà Lương Thị Minh Nguyệt và Đinh Tuấn qua đời. Vua Lê Thái Tổ phong Nhị vị Phúc thần và cho lập đền Kiến Quốc ở làng Ngọc Chuế, dân gian gọi là đền Ruối."
+    },
+    {
+      "year": "Thời Lê Thánh Tông",
+      "vi": "Đền được tu sửa, khắc đôi câu đối và bài minh do Tiến sĩ Lê Tung (khoa Giáp Thìn, niên hiệu Hồng Đức) soạn.",
+      "sources": [
+        "S1"
+      ],
+      "en": "Đền được tu sửa, khắc đôi câu đối và bài minh do Tiến sĩ Lê Tung (khoa Giáp Thìn, niên hiệu Hồng Đức) soạn."
+    },
+    {
+      "year": "1902",
+      "vi": "Vua Thành Thái năm thứ 13: đền được đại trùng tu thành đình, quy mô gần như ngày nay.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "en": "Vua Thành Thái năm thứ 13: đền được đại trùng tu thành đình, quy mô gần như ngày nay."
+    },
+    {
+      "year": "1992",
+      "vi": "Được Bộ Văn hóa – Thông tin xếp hạng di tích lịch sử – văn hóa cấp quốc gia.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "en": "Được Bộ Văn hóa – Thông tin xếp hạng di tích lịch sử – văn hóa cấp quốc gia."
+    },
+    {
+      "year": "2019",
+      "vi": "Đình được trùng tu lại, giữ nguyên nét kiến trúc truyền thống.",
+      "sources": [
+        "S6"
+      ],
+      "en": "Đình được trùng tu lại, giữ nguyên nét kiến trúc truyền thống."
+    }
+  ],
+  "architecture": {
+    "vi": "Tiền đường 5 gian với 4 bộ vì làm theo kiểu chồng rường giá chiêng. Hệ thống xà chạm khắc tứ linh, tứ quý; xà dọc gian giữa chạm lưỡng long chầu nguyệt, mang phong cách thời Hậu Lê (thế kỷ XVII–XVIII). Điểm đặc biệt nhất là hàng cây ruối cổ bao quanh phía trước đình, cao và rậm như bức tường tự nhiên, tán rộng 4–5m; cổng chính cao khoảng 10m, chỉ mở khi có hội.",
+    "sources": [
+      "S6",
+      "S7",
+      "S4"
+    ],
+    "en": "Five-bay front hall with four trusses in the 'chồng rường giá chiêng' style. Carved beams feature the four-animal and four-plant motifs; the central longitudinal beam shows two dragons facing the moon, in the late Lê style (17th–18th centuries). The most distinctive feature is the row of ancient ruối trees in front of the hall, dense and tall like a natural wall, with crowns spanning 4–5 m; the main gate, about 10 m high, opens only during the festival."
+  },
+  "festival": {
+    "vi": "Hàng năm vào ngày 24 và 25 tháng 11 âm lịch, nhân dân địa phương mở hội tưởng nhớ Kiến Quốc phu nhân Lương Thị Minh Nguyệt.",
+    "sources": [
+      "S6",
+      "S9"
+    ],
+    "en": "Each year on the 24th and 25th of the 11th lunar month, local residents hold a festival to commemorate Lady Kiến Quốc, Lương Thị Minh Nguyệt."
+  },
+  "legend": {
+    "vi": "Theo truyền thống địa phương, bà Lương Thị Minh Nguyệt được thờ như nữ tướng, người giúp nghĩa quân Lam Sơn trong việc tình báo. Cách gọi \"nữ tình báo đầu tiên của chính sử\" là cách nói của báo chí, dựa trên truyền thống địa phương.",
+    "sources": [
+      "S1",
+      "S4"
+    ],
+    "en": "According to local tradition, Lương Thị Minh Nguyệt is worshipped as a female general who helped Lam Sơn forces with intelligence work. The phrase 'the first female intelligence agent in official Vietnamese history' is a press description based on local tradition."
+  },
+  "howToGet": {
+    "vi": "Từ TP. Nam Định đi quốc lộ 10 đến ga Cát Đằng, rẽ phải đến Phố Cháy (trung tâm huyện Ý Yên), đi tiếp đường 57 đến cầu Bo, rẽ phải là tới đình.",
+    "sources": [
+      "S8"
+    ],
+    "en": "From Nam Định city, take National Highway 10 to Cát Đằng station, turn right to Phố Cháy (Ý Yên district centre), continue on Road 57 to Cầu Bo, then turn right to reach the hall."
+  },
+  "conservationNote": {
+    "vi": "Trước đợt trùng tu, công trình đã xuống cấp: mái võng, cột kèo bị mối mọt, nền sụt lún.",
+    "sources": [
+      "S10"
+    ],
+    "en": "Before the restoration, the building was degraded: the roof sagged, columns and beams were damaged by termites, and the floor had subsided."
+  }
+}

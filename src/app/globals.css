@@ -1,0 +1,23 @@
+:root { --bg:#faf6ee; --ink:#2b2118; --accent:#8b3a1f; --accent-soft:#f3e2d6; --muted:#6b5d4f; --line:#e6dccb; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+main { max-width: 640px; margin: 0 auto; padding: 12px 16px 24px; }
+img { max-width:100%; height:auto; display:block; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 12px 0 4px; }
+h2 { font-size: 1.15rem; margin-top: 28px; }
+a { color: var(--accent); }
+.muted { color: var(--muted); font-size: .95rem; }
+.btn { display:flex; align-items:center; justify-content:center; min-height:52px; padding:12px; margin:10px 0; background:var(--accent); color:#fff; border-radius:12px; text-decoration:none; font-weight:600; }
+.card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:14px 0; }
+.timeline li { margin-bottom: 12px; }
+
+.site-header { position: sticky; top: 0; z-index: 20; background: var(--bg); display:flex; justify-content:flex-end; padding: calc(8px + env(safe-area-inset-top)) 16px 8px; border-bottom: 1px solid var(--line); }
+.lang-switch { display:flex; gap:8px; }
+.lang-switch a { display:flex; padding:3px; border-radius:6px; border:2px solid transparent; min-width:44px; min-height:36px; align-items:center; justify-content:center; }
+.lang-switch a.active { border-color: var(--accent); background:#fff; }
+
+.bottom-nav { position:fixed; bottom:0; left:0; right:0; z-index:30; display:flex; justify-content:space-around; background:#fff; border-top:1px solid var(--line); padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -2px 10px rgba(43,33,24,.06); }
+.bottom-nav a { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; min-height:56px; color: var(--muted); text-decoration:none; font-size:.72rem; border-radius:10px; max-width: 120px; }
+.bottom-nav a.active { color: var(--accent); background: var(--accent-soft); font-weight:600; }
+.bottom-nav a span { white-space: nowrap; }

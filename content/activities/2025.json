@@ -1,0 +1,12 @@
+{
+  "year": "2025",
+  "items": [
+    {
+      "date": "2025-04",
+      "title": { "vi": "Học sinh học ngoại khóa tại di tích", "en": "Students' field trips to the site" },
+      "description": { "vi": "Báo Nam Định ghi nhận các trường học trên địa bàn xã Trung Nghĩa tổ chức buổi học ngoại khóa tại di tích lịch sử. Xã cũng nêu định hướng kết nối Đình Ruối với các điểm du lịch tâm linh trên địa bàn tỉnh Ninh Bình.", "en": "Nam Định newspaper reported that local schools in Trung Nghĩa commune held field trips at the historical site. The commune also plans to link Đình Ruối with spiritual tourism sites in Ninh Bình province." },
+      "sources": ["S4"],
+      "status": "đã có nguồn báo chí"
+    }
+  ]
+}

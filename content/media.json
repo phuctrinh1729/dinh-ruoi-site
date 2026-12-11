@@ -1,0 +1,25 @@
+{
+  "introVideo": {
+    "file": "",
+    "youtubeId": "",
+    "poster": "/images/hero-placeholder.svg",
+    "alt": {
+      "vi": "Video giới thiệu Đình Ruối",
+      "en": "Introduction video of Đình Ruối"
+    },
+    "label": {
+      "vi": "Video giới thiệu đang được thực hiện",
+      "en": "Introduction video coming soon"
+    },
+    "credit": ""
+  },
+  "hero": {
+    "file": "/images/hero-placeholder.svg",
+    "alt": {
+      "vi": "Ảnh bìa tạm – Đình Ruối",
+      "en": "Temporary cover image – Đình Ruối"
+    },
+    "credit": "",
+    "note": "Thay bằng ảnh thật: WebP, rộng 1600px, dưới 300KB"
+  }
+}

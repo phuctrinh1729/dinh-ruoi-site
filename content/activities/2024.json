@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "items": [
+    {
+      "date": "2024-11 (âm lịch 24–25/11, cần xác nhận ngày dương)",
+      "title": { "vi": "Báo chí đưa tin về lễ hội Đình Ruối", "en": "Press coverage of the Đình Ruối festival" },
+      "description": { "vi": "Báo Gia đình & Xã hội đưa tin về không gian đình và hàng ruối cổ bao quanh. Bài viết không nêu rõ ngày diễn ra hoạt động.", "en": "Gia đình & Xã hội newspaper reported on the hall and the ancient ruối hedge. The article does not state the event date." },
+      "sources": ["S7"],
+      "status": "đang kiểm chứng"
+    },
+    {
+      "date": "2024-12-30",
+      "title": { "vi": "Bài viết về rặng ruối cổ trăm năm", "en": "Feature on the century-old ruối hedge" },
+      "description": { "vi": "Báo Dân Việt đăng bài về rặng ruối cổ bao quanh đình, nơi thờ Kiến Quốc phu nhân.", "en": "Dân Việt newspaper published a feature on the ruối hedge that surrounds the hall." },
+      "sources": ["S9"],
+      "status": "đã có nguồn báo chí"
+    }
+  ]
+}
